@@ -36,4 +36,6 @@
 — 𝒚𝒐𝒖 𝑪𝑨𝑵'𝑻 𝑘𝑖𝑠𝑠 𝒎𝒆 𝒊𝒏 𝒈𝒂𝒎𝒆 (𝒐𝒏𝒍𝒚 𝒎𝒚 𝒘𝒊𝒇𝒆 𝒄𝒂𝒏)
 
 — 𝒚𝒐𝒖 𝑪𝑨𝑵 𝒃𝒆 𝒎𝒚 𝑓𝑟𝑖𝑒𝑛𝑑
-
+<p align="center">
+  <img src="./angelicwarden_fanart_notmine.png" width="250" />
+</p>
