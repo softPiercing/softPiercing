@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**softPiercing/softPiercing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+𖥔 — follow my main account : @cyrafifiem `` *
 
-Here are some ideas to get you started:
+⛓️⛓️
+⛓️⛓️
+⛓️⛓️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 𝗥𝗘𝗔𝗗 📖
+
+— 𝒑𝒍𝒂𝒄𝒆 : 𝑚𝑐𝑦𝑡 𝑎𝑟𝑒𝑎, ℎ𝑏/ℎℎ 𝑎𝑟𝑒𝑎
+
+— 𝒋𝒐𝒃 : 𝑐ℎ𝑖𝑙𝑙𝑖𝑛𝑔 𝑖𝑛 𝑔𝑎𝑚𝑒
+
+— 𝒈𝒐𝒂𝒍 : 𝑟𝑒𝑎𝑐ℎ 100 + 𝑓𝑜𝑙𝑙𝑜𝑤𝑒𝑟𝑠!
+
+— 𝒄𝒐𝒎𝒎𝒊𝒔𝒔𝒊𝒐𝒏 : 𝑓𝑜𝑙𝑙𝑜𝑤 4 𝑎 𝑓𝑟𝑒𝑒 𝑐𝑜𝑠𝑝𝑙𝑎𝑦 𝑠𝑘𝑖𝑛 (𝑦𝑜𝑢 𝑐𝑎𝑛 𝑝𝑖𝑐𝑘!)
+
+— 𝒔𝒐𝒏𝒂 : 𝑐𝑙𝑜𝑤𝑛𝑝𝑖𝑒𝑟𝑐𝑒, 𝑎𝑛𝑔𝑒𝑙𝑖𝑐 𝑤𝑎𝑟𝑑𝑒𝑛, 𝑝𝑎𝑟𝑟𝑜𝑡𝑋2
+
+⛓️⛓️
+⛓️⛓️
+⛓️⛓️
+
+# ⚠️𝗖𝗔𝗡 / 𝗖𝗔𝗡'𝗧 ❌
+
+— 𝒚𝒐𝒖 𝑪𝑨𝑵'𝑻 𝑐𝑢𝑑𝑑𝑙𝑒 𝒎𝒆 𝒘𝒉𝒆𝒏 𝒎𝒚 𝒘𝒊𝒇𝒆 𝒊𝒔 𝒂𝒓𝒐𝒖𝒏𝒅
+
+— 𝒚𝒐𝒖 𝑪𝑨𝑵 𝑖𝑛𝑡𝑒𝑟𝑎𝑐𝑡 𝒇𝒓𝒆𝒆𝒍𝒚 𝒊𝒏 𝒑𝒖𝒃𝒍𝒊𝒄/𝒘𝒉𝒊𝒔𝒑𝒆𝒓
+
+— 𝒚𝒐𝒖 𝑪𝑨𝑵'𝑻 𝑓𝑙𝑖𝑟𝑡 𝒘𝒊𝒕𝒉 𝒎𝒆
+
+— 𝒚𝒐𝒖 𝑪𝑨𝑵 𝑤ℎ𝑖𝑠𝑝𝑒𝑟 𝒎𝒆 𝒊𝒇 𝒘𝒂𝒏𝒕 𝒕𝒐 𝒄𝒐𝒎𝒎𝒊𝒔
+
+— 𝒚𝒐𝒖 𝑪𝑨𝑵'𝑻 𝑘𝑖𝑠𝑠 𝒎𝒆 𝒊𝒏 𝒈𝒂𝒎𝒆 (𝒐𝒏𝒍𝒚 𝒎𝒚 𝒘𝒊𝒇𝒆 𝒄𝒂𝒏)
+
+— 𝒚𝒐𝒖 𝑪𝑨𝑵 𝒃𝒆 𝒎𝒚 𝑓𝑟𝑖𝑒𝑛𝑑
+
