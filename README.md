@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./clownzy_fanart_notmine.jpg" width="250" />
+</p>
 𖥔 — follow my main account : @cyrafifiem `` *
 
 ⛓️⛓️
