@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./solz_black_chain.png" width="300%" />
 </p>
