@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./solz_black_chain.png" width="300%" />
-</p>
 𖥔 — follow my main account : @cyrafifiem `` *
 
 ⛓️⛓️
@@ -19,9 +16,9 @@
 
 — 𝒔𝒐𝒏𝒂 : 𝑐𝑙𝑜𝑤𝑛𝑝𝑖𝑒𝑟𝑐𝑒, 𝑎𝑛𝑔𝑒𝑙𝑖𝑐 𝑤𝑎𝑟𝑑𝑒𝑛, 𝑝𝑎𝑟𝑟𝑜𝑡𝑋2
 
-⛓️⛓️
-⛓️⛓️
-⛓️⛓️
+<p align="center">
+  <img src="./solz_black_chain.png" width="100%" />
+</p>
 
 # ⚠️𝗖𝗔𝗡 / 𝗖𝗔𝗡'𝗧 ❌
 
@@ -37,6 +34,3 @@
 
 — 𝒚𝒐𝒖 𝑪𝑨𝑵 𝒃𝒆 𝒎𝒚 𝑓𝑟𝑖𝑒𝑛𝑑
 
-<p align="center">
-  <img src="./solz_black_chain.png" width="300%" />
-</p>
