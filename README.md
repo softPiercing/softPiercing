@@ -37,5 +37,5 @@
 
 — 𝒚𝒐𝒖 𝑪𝑨𝑵 𝒃𝒆 𝒎𝒚 𝑓𝑟𝑖𝑒𝑛𝑑
 <p align="center">
-  <img src="./angelicwarden_fanart_notmine.png" width="250" />
+  <img src="./angelicwarden_fanart_notmine.jpg" width="250" />
 </p>
