@@ -1,4 +1,7 @@
 
+<p align="center">
+  <img src="./solz_black_chain.png" width="100%" />
+</p>
 𖥔 — follow my main account : @cyrafifiem `` *
 
 ⛓️⛓️
@@ -35,3 +38,6 @@
 
 — 𝒚𝒐𝒖 𝑪𝑨𝑵 𝒃𝒆 𝒎𝒚 𝑓𝑟𝑖𝑒𝑛𝑑
 
+<p align="center">
+  <img src="./solz_black_chain.png" width="100%" />
+</p>
